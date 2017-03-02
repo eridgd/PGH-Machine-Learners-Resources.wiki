@@ -15,6 +15,7 @@
 ## Intro to Machine Learning
 
 ### Books
+* [The Master Algorithm, aka the book we should all be reading for this group](https://www.amazon.com/Master-Algorithm-Ultimate-Learning-Machine/dp/0465065708) - Predo Domingos 2015
 * [An Intro to Statistical Learning](http://www-bcf.usc.edu/~gareth/ISL/) - Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani 2016
 * [The Elements of Statistical Learning](http://statweb.stanford.edu/~tibs/ElemStatLearn/printings/ESLII_print10.pdf) - Trevor Hastie, Robert Tibshirani, Jerome Friedman 2017
 * [Learning from Data](http://amlbook.com/) - Yaser Abu-Mostafa 2012 (see companion course below)
@@ -153,7 +154,7 @@
 * Probability
     * [Stanford/Coursera Probabilistic Graphical Models](https://www.coursera.org/specializations/probabilistic-graphical-models) - Daphne Koller
 * Information Theory
-    * [Cambridge Information Theory, Pattern Recognition, and Neural Networks](https://www.youtube.com/playlist?list=PLruBu5BI5n4aFpG32iMbdWoRVAA-Vcso6) - David J. C. MacKay
+    * [Cambridge Information Theory, Pattern Recognition, and Neural Networks](https://www.youtube.com/playlist?list=PLruBu5BI5n4aFpG32iMbdWoRVAA-Vcso6) - David J. C. MacKay 2014
 
 
 ## Blogs
