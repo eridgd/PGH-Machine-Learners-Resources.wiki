@@ -1,5 +1,7 @@
-## Table of Contents
+# Pittsburgh Machine Learners Resources
 
+
+## Table of Contents
  - [Intro to Machine Learning](#intro-to-machine-learning)
  - [Deep Learning / Neural Networks](#deep-learning--neural-networks)
  - [Natural Language Processing](#natural-language-processing)
@@ -11,6 +13,7 @@
  - [Videos](#videos)
  - [Datasets](#datasets)
  - [Other Links](#other-links)
+
 
 ## Intro to Machine Learning
 
@@ -101,7 +104,8 @@
 * 
 
 ### Software
-* OpenCV 
+* [OpenCV](http://opencv.org/)
+* [SimpleCV](http://simplecv.org/)
 
 
 ## Reinforcement Learning
@@ -168,9 +172,9 @@
 
 
 ## Videos
+* [Andrew Ng: Artificial Intelligence is the New Electricity](https://www.youtube.com/watch?v=21EiKfQYZXc&t=14s)
 * [Bay Area Deep Learning School 2016](https://www.youtube.com/playlist?list=PLWtzrfzH7gsfxTs8neTRJDXuqAn7qeV4E)
 * [Deep Learning Summer School, Montreal 2016](http://videolectures.net/deeplearning2016_montreal/)
-* [Andrew Ng: Artificial Intelligence is the New Electricity](https://www.youtube.com/watch?v=21EiKfQYZXc&t=14s)
 * [Obstacles to progress in AI - Yann LeCun (Facebook)](https://www.youtube.com/watch?v=9Kgk4s7yG1c)
 * [NIPS 2016 Workshop on Adversarial Training](https://www.youtube.com/playlist?list=PLJscN9YDD1buxCitmej1pjJkR5PMhenTF)
 * [How we teach computers to understand pictures | Fei Fei Li](https://www.youtube.com/watch?v=40riCqvRoMs)
@@ -178,13 +182,9 @@
 * [Blakemore 1973 Kitten Visual Cortex Experiment](https://www.youtube.com/watch?v=QzkMo45pcUo)
 * [Claude Shannon demonstrates machine learning](https://www.youtube.com/watch?v=vPKkXibQXGA)
 
+
 ## Datasets
+
 
 ## Other Links
 * [Cat Paper Collection](https://people.eecs.berkeley.edu/~junyanz/cat/cat_papers.html)
-
-
-
-
-
-
