@@ -129,8 +129,7 @@
 ### Courses
 * [MIT 6.S094: Deep Learning for Self-Driving Cars](http://selfdrivingcars.mit.edu/) - Lex Fridman 2017
 * Intro to Robotics 1 / 2
-* SLAM other
-* SLAM https://www.youtube.com/channel/UCi1TC2fLRvgBQNe-T4dp8Eg
+* [U. Freiberg SLAM Course](https://www.youtube.com/playlist?list=PLgnQpQtFTOGQrZ4O5QzbIHgl3b1JHimN_) - Cyrill Stachniss 2013/2014
 
 
 ## Math
