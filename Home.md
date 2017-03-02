@@ -57,9 +57,9 @@
 ### Courses
 * [Neural Networks for Machine Learning](https://www.youtube.com/playlist?list=PLoRl3Ht4JOcdU872GhiYWf6jwrk_SNhz9) — Geoffrey Hinton 2012
 * [Neural networks class - Université de Sherbrooke](https://www.youtube.com/playlist?list=PL6Xpj9I5qXYEcOhn7TqghAJ6NAPrNmUBH) - Hugo Larochelle 2013
-* [Practical Deep Learning For Coders](http://course.fast.ai/)
 * [MIT 6.S191: Introduction to Deep Learning](http://introtodeeplearning.com/) - 2017
 * [Oxford Deep Learning](https://www.youtube.com/playlist?list=PLE6Wd9FR--EfW8dtjAuPoTuPcqmOV53Fu) - Nando de Freitas 2015
+* [Practical Deep Learning For Coders](http://course.fast.ai/)
 
 ### Software
 * [TensorFlow (Google)](http://tensorlow.org/) - Python
@@ -86,10 +86,10 @@
 * [Oxford Deep Learning for Natural Language Processing](https://github.com/oxford-cs-deepnlp-2017/lectures/) - Phil Blunsom 2016-2017
 
 ### Software
-* [gensim: Topic modelling for humans - Radim Řehůřek](https://radimrehurek.com/gensim/)
-* [spaCy - "Industrial-Strength Natural Language Processing in Python"](https://spacy.io/)
 * [Natural Language Toolkit (NLTK)](http://www.nltk.org)
 * [Stanford CoreNLP – a suite of core NLP tools](http://stanfordnlp.github.io/CoreNLP/)
+* [gensim: Topic modelling for humans - Radim Řehůřek](https://radimrehurek.com/gensim/)
+* [spaCy - "Industrial-Strength Natural Language Processing in Python"](https://spacy.io/)
 
 
 ## Computer Vision
